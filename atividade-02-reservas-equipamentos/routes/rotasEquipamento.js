@@ -11,4 +11,7 @@ router.get('/altera/:id', controllerEquipamento.altera_get);
 /* POST Altera quantidade disponível. */
 router.post('/altera/:id', controllerEquipamento.altera_post);
 
+/* GET Dashboard de Equipamentos. */
+router.get('/dashboard', controllerEquipamento.dashboard);
+
 module.exports = router;
