@@ -11,4 +11,7 @@ router.post('/cria/:id_equipamento', controllerReserva.cria_post);
 /* GET Confirmação da Reserva. */
 router.get('/confirmacao/:id_reserva', controllerReserva.confirmacao);
 
+/* GET Gerenciamento de Reservas. */
+router.get('/gerencia', controllerReserva.gerencia);
+
 module.exports = router;
