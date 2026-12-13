@@ -1,5 +1,7 @@
 # Catálogo de Oficinas
 
+> A Avaliação Prática 02 (Reservas de Equipamentos, com MySQL e MongoDB) está na pasta [`atividade-02-reservas-equipamentos`](atividade-02-reservas-equipamentos), com README próprio.
+
 Avaliação Prática 01 da disciplina Desenvolvimento Back-end I (Pós-graduação em Desenvolvimento Fullstack, IF Sudeste MG).
 
 Aplicação web com renderização no servidor para manter um catálogo de oficinas de treinamento. Os dados ficam em memória durante a execução.
