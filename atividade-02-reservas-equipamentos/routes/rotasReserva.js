@@ -14,4 +14,7 @@ router.get('/confirmacao/:id_reserva', controllerReserva.confirmacao);
 /* GET Gerenciamento de Reservas. */
 router.get('/gerencia', controllerReserva.gerencia);
 
+/* GET Altera Status da Reserva. */
+router.get('/status/:id_reserva/:novo_status', controllerReserva.altera_status);
+
 module.exports = router;

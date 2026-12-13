@@ -119,3 +119,20 @@ exports.gerencia = async function (req, res) {
     // renderiza o arquivo dentro da pasta view
     res.render('gerenciaReserva', contexto)
 }
+
+// função responsável por alterar o status de uma reserva (qualquer status pode ir para qualquer outro)
+exports.altera_status = async function (req, res) {
+    var id = req.params.id_reserva
+    var novo_status = req.params.novo_status
+
+    // só aceita os três status previstos para a aplicação
+    if (['PENDENTE', 'CONFIRMADA', 'CANCELADA'].includes(novo_status)) {
+        await Reserva.update(
+            { status: novo_status },
+            { where: { id: id } },
+        )
+    }
+
+    // redireciona para a tela de gerenciamento
+    res.redirect('/reserva/gerencia')
+}
